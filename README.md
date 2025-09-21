@@ -53,7 +53,8 @@ auto-pytest-agent/
 
 Clone este repositório
 
-git clone https://github.com/seu-usuario/auto-pytest-agent.git
+
+https://github.com/edgarlsx/DIO-auto-pytest-agent.git
 
 cd auto-pytest-agent
 
